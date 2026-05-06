@@ -1,0 +1,14 @@
+{
+  "name": "blevinstein-skills",
+  "owner": { "name": "blevinstein" },
+  "metadata": {
+    "description": "Personal skills marketplace"
+  },
+  "plugins": [
+    {
+      "name": "blevinstein-skills",
+      "source": "./",
+      "description": "Personal agent skills"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "blevinstein-skills",
+  "version": "0.1.0",
+  "description": "Personal agent skills",
+  "author": { "name": "blevinstein" },
+  "repository": "https://github.com/blevinstein/blevinstein-skills",
+  "license": "MIT",
+  "skills": "./skills/"
+}
